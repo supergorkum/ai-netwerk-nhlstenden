@@ -25,7 +25,7 @@ export default function AIKoersVerslag() {
   const [fout, setFout] = useState('')
   const login = () => {
     // Demo (besluit van Edgar, 1 november 2026): de hele site opent alleen met
-    // een doorgangspas van de portfolio (A2B-poort, sinds v2.54), dus dit scherm
+    // de site is open zonder poort (sinds v2.56), dus dit scherm
     // laat iedereen door, ook met een leeg veld. Niet terugzetten tenzij Edgar
     // erom vraagt. Alleen Beheer en videobeheer vragen het beheerwachtwoord.
     setToegang(true); setFout('')
@@ -93,7 +93,7 @@ export default function AIKoersVerslag() {
           <div className="text-center mb-6">
             <div className="text-4xl mb-3">🔒</div>
             <h2 className="text-xl font-bold text-nhl-blauw">AI-Koers Rapport</h2>
-            <p className="text-gray-500 text-sm mt-1">Het AI-Netwerk opent alleen via de portfolio van A.I. 2 Business. In deze demo kom je hier zonder code verder.</p>
+            <p className="text-gray-500 text-sm mt-1">Het AI-Netwerk is open voor iedereen die het adres kent. In deze demo kom je hier zonder code verder.</p>
           </div>
           <input type="password" value={code} onChange={e => setCode(e.target.value)} onKeyDown={e => e.key === 'Enter' && login()}
             placeholder="Code (niet nodig in deze demo)" className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm mb-3 focus:outline-none focus:ring-2 focus:ring-nhl-blauw" />

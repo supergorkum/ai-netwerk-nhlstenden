@@ -1500,6 +1500,15 @@ export default function Beheer({ berichten, setBerichten, videos, setVideos, act
                 versie: APP_VERSIE, datum: APP_VERSIE_DATUM,
                 label: 'Huidige versie', labelKleur: 'bg-green-100 text-green-700',
                 items: [
+                  'Het AI-Netwerk is weer direct open: na het invullen van het adres komt u meteen binnen, zonder inlogscherm en zonder omweg via een portfolio.',
+                  'Beheer en het videobeheer vragen nog steeds het beheerwachtwoord. Voer geen gegevens in die niet openbaar mogen zijn: wie het adres kent, kan de site en de opgeslagen gegevens zien.',
+                ],
+              },
+
+              {
+                versie: 'v2.55', datum: 'November 2026',
+                label: null, labelKleur: '',
+                items: [
                   'Beheer en het videobeheer vragen weer een wachtwoord. Een fout wachtwoord of een leeg veld geeft een melding; de knop Toegang en Enter werken allebei. In de code staat alleen een gezouten hash van het wachtwoord, en de controle gebeurt in de browser.',
                   'Het rapport, het AI-Koers-verslag en de downloads blijven zonder code. De teksten op die schermen noemen nu de toegang via de portfolio van A.I. 2 Business in plaats van het oude sitewachtwoord.',
                 ],
